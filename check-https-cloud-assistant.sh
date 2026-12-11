@@ -180,7 +180,7 @@ assert_contains "$WORK_DIR/index.html" '<link rel="canonical" href="https://www.
 assert_occurrences "$WORK_DIR/index.html" '<span class="connector-word">and</span>' "14" "www homepage connector words"
 assert_header "$WORK_DIR/home.headers" "Content-Type" "text/html" "www homepage"
 assert_page_headers "$WORK_DIR/home.headers" "www homepage"
-assert_sha256 "$WORK_DIR/index.html" "9e7f7b10d4afc4abd131b0d573a4c5e0aa76cdf08ab92d9aa7012ec6ad18236d" "www homepage"
+assert_sha256 "$WORK_DIR/index.html" "6fa42db8f1b138acbe24e45e400829c106b0324c21101a78f10f45e5281832db" "www homepage"
 
 privacy_status="$(fetch GET \
   "https://www.flourishculturekol.com/privacy.html" \
